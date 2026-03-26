@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Van Gogh Gallery</title>
+  <title>Van Gogh's Gallery</title>
   <style>
 
     html, body { 
@@ -20,12 +20,14 @@
       display: flex;
       margin-top: 0; 
       padding-top: 0;
+      align-items: center; 
       justify-content: center;
     } 
 
     h1 {
       text-align: center; 
-      margin-top: 15px;
+      margin-top: -100px;
+      margin-bottom: 40px;
       font-family: 'Vladimir Script';
       color: rgb(7, 82, 156);
       font-size: 60px;
@@ -60,6 +62,15 @@
       color: dodgerblue;
     }
 
+    .image-list ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .image-list li {
+      margin-bottom: 25px;
+    }
+
     .image-list label:hover, #label:hover { 
       color: orange;
       cursor: pointer;
@@ -71,8 +82,8 @@
       flex-direction: column;
       border: 5px double dodgerblue; 
       border-radius: 12px;
-      height: 55vh;
-      width: 48vh;
+      height: 65vh;
+      width: 55vh;
       overflow: hidden;
       background-color: lightcyan;
       padding: 10px; 
@@ -103,8 +114,7 @@
     font-weight: bold;
     font-family: "Lucida Console", monospace;
     color: dodgerblue;
-    width: 100%;
-    }
+    width: 100%;}
 
 
     .submit-row {
@@ -125,6 +135,9 @@
     }
 
     button:hover { color: orange; border-color: orange; }
+
+
+
 
 </style>
 </head>
